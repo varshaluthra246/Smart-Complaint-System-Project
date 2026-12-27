@@ -1,5 +1,5 @@
 # 🧠 Smart Complaint Intelligence System
-<b> AI-Powered Customer Complaint Analysis & Management Dashboard <b>
+<b> AI-Powered Customer Complaint Analysis & Management Dashboard </b>
 
 # 🎥 Project Overview  
 
