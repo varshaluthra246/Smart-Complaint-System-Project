@@ -9,6 +9,8 @@ Instead of manually reading and managing hundreds of customer complaints, this a
 
 The system helps businesses understand customer problems, identify urgent complaints, improve customer satisfaction, and make data-driven management decisions.
 
+<a href = "https://ml-recommendation-project.streamlit.app/"> <b> VIEW LIVE PROJECT </b> </a>
+
 # ✨ Features
 # 📝 Individual Complaint Analysis
 
